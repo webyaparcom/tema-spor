@@ -2006,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3734,7 +3734,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3852,7 +3852,7 @@
       "name": "Değer Kenar Başlık — yapışkan başlık + üst çizgili metin ızgarası",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4153,7 +4153,7 @@
       "local": "body",
       "desing": {
         "img": "spor-agirlik.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Ritim Spor Merkezi",
           "en": "Ritim Sports Centre",
@@ -4683,8 +4683,8 @@
       "name": "Ekip Jenerik — film jeneriği tipografisi",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-text, #111318)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -5594,7 +5594,7 @@
             "en": "Book a trial class",
             "ar": "احجز حصة تجريبية"
           },
-          "ctaUrl": "../deneme-dersi/",
+          "ctaUrl": "/deneme-dersi/",
           "featured": false
         },
         {
@@ -5624,7 +5624,7 @@
             "en": "Book a trial class",
             "ar": "احجز حصة تجريبية"
           },
-          "ctaUrl": "../deneme-dersi/",
+          "ctaUrl": "/deneme-dersi/",
           "featured": true,
           "flag": {
             "tr": "Önerilen",
@@ -5659,7 +5659,7 @@
             "en": "Book a trial class",
             "ar": "احجز حصة تجريبية"
           },
-          "ctaUrl": "../deneme-dersi/",
+          "ctaUrl": "/deneme-dersi/",
           "featured": false
         }
       ],
@@ -5847,7 +5847,7 @@
       "name": "Sayfa İçindekiler — numaralı dikey menü çizgisi",
       "desing": {
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "height": "200",
         "opacity": "0.5",
         "font-size": "32",
